@@ -1,0 +1,11 @@
+{
+  "name": "@template/kits-move",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "aptos": "^1.21.0",
+    "@template/move-artifacts": "workspace:*",
+    "@template/domain": "workspace:*"
+  }
+}

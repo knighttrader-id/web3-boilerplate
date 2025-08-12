@@ -1,0 +1,15 @@
+{
+  "name": "daniels-setup-plus-ui",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "build": "pnpm -C apps/web-user build && pnpm -C apps/web-admin build",
+    "test": "pnpm -C chain/clarity test && pnpm -C chain/evm test",
+    "artifacts": "pnpm -C chain/clarity export && pnpm -C chain/evm export"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "tsx": "^4.0.0"
+  }
+}

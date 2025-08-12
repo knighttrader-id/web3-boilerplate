@@ -1,0 +1,20 @@
+{
+  "name": "@template/chain-evm",
+  "private": true,
+  "scripts": {
+    "devnet": "hardhat node",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:polygon": "hardhat run scripts/deploy.ts --network polygon",
+    "deploy:arbitrum": "hardhat run scripts/deploy.ts --network arbitrum",
+    "deploy:optimism": "hardhat run scripts/deploy.ts --network optimism",
+    "export": "tsx scripts/export-artifacts.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.9",
+    "typescript": "^5.5.0",
+    "tsx": "^4.0.0",
+    "dotenv": "^16.4.5"
+  }
+}

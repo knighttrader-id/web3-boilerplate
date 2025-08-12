@@ -1,0 +1,12 @@
+{
+  "name": "@template/kits-clarity",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@stacks/network": "^6.11.0",
+    "@stacks/transactions": "^6.11.0",
+    "@template/clarity-artifacts": "workspace:*",
+    "@template/domain": "workspace:*"
+  }
+}

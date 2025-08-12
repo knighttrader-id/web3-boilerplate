@@ -1,0 +1,11 @@
+{
+  "name": "@template/kits-sui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mysten/sui.js": "^0.54.1",
+    "@template/sui-artifacts": "workspace:*",
+    "@template/domain": "workspace:*"
+  }
+}

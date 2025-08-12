@@ -1,0 +1,11 @@
+{
+  "name": "@template/kits-solana",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@template/solana-artifacts": "workspace:*",
+    "@template/domain": "workspace:*"
+  }
+}

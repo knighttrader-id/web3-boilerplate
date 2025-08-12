@@ -1,0 +1,9 @@
+node_modules
+.pnpm-store
+.DS_Store
+.vscode
+.env*
+.next
+out
+chain/clarity/.clarinet
+chain/clarity/.cache

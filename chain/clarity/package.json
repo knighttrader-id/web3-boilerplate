@@ -1,0 +1,13 @@
+{
+  "name": "@template/chain-clarity",
+  "private": true,
+  "scripts": {
+    "devnet": "clarinet integrate",
+    "test": "clarinet test",
+    "export": "tsx scripts/export-artifacts.ts"
+  },
+  "devDependencies": {
+    "@hirosystems/clarinet": "latest",
+    "tsx": "^4.0.0"
+  }
+}

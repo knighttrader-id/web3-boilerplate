@@ -1,0 +1,10 @@
+{
+  "name": "@template/chain-solana",
+  "private": true,
+  "scripts": {
+    "devnet": "solana-test-validator",
+    "test": "echo \"Add Solana tests\" && exit 0",
+    "export": "tsx scripts/export-artifacts.ts"
+  },
+  "devDependencies": { "tsx": "^4.0.0", "typescript": "^5.5.0" }
+}

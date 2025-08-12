@@ -1,0 +1,9 @@
+{
+  "name": "@template/chain-sui",
+  "private": true,
+  "scripts": {
+    "devnet": "echo \"Start your Sui localnet (sui-test-validator) separately\" && node -e \"setInterval(()=>{},1e9)\"",
+    "export": "tsx scripts/export-artifacts.ts"
+  },
+  "devDependencies": { "tsx": "^4.0.0", "typescript": "^5.5.0" }
+}

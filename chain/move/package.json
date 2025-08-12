@@ -1,0 +1,10 @@
+{
+  "name": "@template/chain-move",
+  "private": true,
+  "scripts": {
+    "devnet": "aptos node run-local-testnet --force-restart --assume-yes",
+    "test": "echo \"Add Move tests\" && exit 0",
+    "export": "tsx scripts/export-artifacts.ts"
+  },
+  "devDependencies": { "tsx": "^4.0.0", "typescript": "^5.5.0" }
+}
